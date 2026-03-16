@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styl.css" />
+    <title>Rejestracja</title>
+  </head>
+  <body>
+    <header>
+      <h1>Formularz rejestracyjny konferencji <i>Nasze Kwiaty</i></h1>
+    </header>
+    <main>
+      <div class="form-grid">
+        <section id="osobowe">
+          <form>
+            <h2>Dane osobowe</h2>
+            <input type="text" placeholder="Wpisz imię..." required />
+            <input type="text" placeholder="Wpisz nazwisko..." required />
+            <button id="osoboweBtn">Następna karta</button>
+          </form>
+        </section>
+        <section id="kontaktowe">
+          <form>
+            <h2>Dane kontaktowe</h2>
+            <input type="email" placeholder="Twój e-mail..." required />
+            <input type="tel" placeholder="Twój numer telefonu..." required />
+            <button id="kontaktowaBtn">Następna karta</button>
+          </form>
+        </section>
+        <section id="haslo">
+          <form>
+            <h2>Hasło do logowania</h2>
+            <input
+              type="password"
+              placeholder="Podaj hasło"
+              required
+              id="password"
+            />
+            <input
+              type="password"
+              placeholder="Powtórz hasło"
+              required
+              id="password_repeat"
+            />
+            <button id="haslowaBtn">Zatwierdź</button>
+          </form>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <section id="film">
+        <video src="motyl.mp4" controls>
+          Przeglądarka nie obsługuje tego formatu
+        </video>
+      </section>
+      <section>
+        <h3>Plan konferencji</h3>
+        <table border="1px">
+          <tr>
+            <th style="font-weight: 100">9:00 - 12:00</th>
+            <td>Pielęgnacja roślin</td>
+          </tr>
+          <tr>
+            <th style="font-weight: 100">13:00 - 15:00</th>
+            <td>Targi kwiatowe</td>
+          </tr>
+        </table>
+      </section>
+      <section>
+        <p><a href="https://kwiaty.pl">Internetowa kwiaciarnia</a></p>
+      </section>
+      <section>
+        <p>Formularz wykonał: Denys Shpoltakov</p>
+      </section>
+    </footer>
+    <script src="skrypt.js"></script>
+  </body>
+</html>
